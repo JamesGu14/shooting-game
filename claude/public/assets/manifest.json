@@ -1,0 +1,33 @@
+{
+  "models": {
+    "player": "models/robot_player.glb",
+    "enemy.standard": "models/robot_enemy.glb",
+    "weapon.blaster": "models/blaster.glb",
+    "cover.a": "models/cover_crate.glb",
+    "cover.b": "models/cover_barrel.glb",
+    "cover.c": "models/cover_console.glb",
+    "cover.d": "models/cover_canister.glb"
+  },
+  "images": {
+    "env.skybox": "images/starfield.jpg",
+    "ui.heart": "images/heart.png",
+    "ui.reticle": "images/reticle.png",
+    "ui.button": "images/button.png"
+  },
+  "sfx": {
+    "shoot": "sfx/shoot.wav",
+    "hit": "sfx/hit.wav",
+    "enemy-death": "sfx/enemy-death.wav",
+    "player-damage": "sfx/player-damage.wav",
+    "ui-click": "sfx/ui-click.wav",
+    "ui-confirm": "sfx/ui-confirm.wav",
+    "combo-connect": "sfx/combo-connect.wav",
+    "combo-triple": "sfx/combo-triple.wav",
+    "combo-rampage": "sfx/combo-rampage.wav",
+    "wave-start": "sfx/wave-start.wav",
+    "victory": "sfx/victory.wav",
+    "defeat": "sfx/defeat.wav",
+    "pause-in": "sfx/pause-in.wav",
+    "pause-out": "sfx/pause-out.wav"
+  }
+}

@@ -1,0 +1,33 @@
+export const manifest = {
+  models: {
+    player: '/assets/models/robot_player.glb',
+    'enemy.standard': '/assets/models/robot_enemy.glb',
+    'weapon.blaster': '/assets/models/blaster.glb',
+    'cover.a': '/assets/models/cover_crate.glb',
+    'cover.b': '/assets/models/cover_barrel.glb',
+    'cover.c': '/assets/models/cover_console.glb',
+    'cover.d': '/assets/models/cover_canister.glb',
+  },
+  images: {
+    'env.skybox': '/assets/images/starfield.jpg',
+    'ui.heart': '/assets/images/heart.png',
+    'ui.reticle': '/assets/images/reticle.png',
+    'ui.button': '/assets/images/button.png',
+  },
+  sfx: {
+    shoot: '/assets/sfx/shoot.wav',
+    hit: '/assets/sfx/hit.wav',
+    'enemy-death': '/assets/sfx/enemy-death.wav',
+    'player-damage': '/assets/sfx/player-damage.wav',
+    'ui-click': '/assets/sfx/ui-click.wav',
+    'ui-confirm': '/assets/sfx/ui-confirm.wav',
+    'combo-connect': '/assets/sfx/combo-connect.wav',
+    'combo-triple': '/assets/sfx/combo-triple.wav',
+    'combo-rampage': '/assets/sfx/combo-rampage.wav',
+    'wave-start': '/assets/sfx/wave-start.wav',
+    victory: '/assets/sfx/victory.wav',
+    defeat: '/assets/sfx/defeat.wav',
+    'pause-in': '/assets/sfx/pause-in.wav',
+    'pause-out': '/assets/sfx/pause-out.wav',
+  },
+};

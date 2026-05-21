@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(kill bff1b2xc5 *)",
+      "Bash(pkill -f \"vite\")"
+    ]
+  }
+}

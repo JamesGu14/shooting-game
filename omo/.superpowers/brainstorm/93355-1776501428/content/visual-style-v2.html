@@ -1,0 +1,161 @@
+
+<style>
+  .style-row {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+  .style-row .content { flex: 1; }
+  .style-preview {
+    width: 200px;
+    height: 160px;
+    border-radius: 10px;
+    background: var(--bg-tertiary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+  }
+
+  /* A: 卡通乐高风格 */
+  .lego-bot {
+    display: grid;
+    grid-template-columns: 30px 30px 30px;
+    grid-template-rows: 25px 35px 25px 20px;
+    gap: 2px;
+  }
+  .lego-bot div {
+    border-radius: 3px;
+    border: 1px solid rgba(0,0,0,0.15);
+  }
+  .lego-head { background: #FFD700; }
+  .lego-eye { background: white; border: 2px solid #333 !important; border-radius: 50% !important; }
+  .lego-body { background: #E74C3C; }
+  .lego-arm { background: #3498DB; }
+  .lego-leg { background: #2ECC71; }
+
+  /* B: 科幻机甲风格 */
+  .mech-bot {
+    position: relative;
+    width: 100px;
+    height: 120px;
+  }
+  .mech-head {
+    width: 50px; height: 40px;
+    background: linear-gradient(135deg, #7f8c8d, #bdc3c7);
+    border-radius: 8px 8px 0 0;
+    margin: 0 auto;
+    position: relative;
+  }
+  .mech-eye {
+    width: 20px; height: 8px;
+    background: #00ffff;
+    border-radius: 4px;
+    position: absolute;
+    top: 15px; left: 15px;
+    box-shadow: 0 0 8px #00ffff;
+  }
+  .mech-body {
+    width: 60px; height: 50px;
+    background: linear-gradient(135deg, #95a5a6, #7f8c8d);
+    border-radius: 5px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .mech-chest {
+    width: 30px; height: 20px;
+    background: #34495e;
+    border-radius: 3px;
+    margin: 8px auto 0;
+  }
+  .mech-arm {
+    width: 15px; height: 40px;
+    background: #7f8c8d;
+    border-radius: 5px;
+    position: absolute;
+    top: 45px;
+  }
+  .mech-arm.left { left: 8px; }
+  .mech-arm.right { right: 8px; }
+
+  /* C: 像素/复古风格 */
+  .pixel-bot {
+    display: grid;
+    grid-template-columns: repeat(12, 8px);
+    grid-template-rows: repeat(14, 8px);
+    gap: 0;
+  }
+  .pixel-bot div { width: 8px; height: 8px; }
+  .p0 { background: transparent; }
+  .p1 { background: #2ECC71; }
+  .p2 { background: #27AE60; }
+  .p3 { background: #F1C40F; }
+  .p4 { background: #E74C3C; }
+  .p5 { background: white; }
+  .p6 { background: #34495E; }
+  .p7 { background: #1ABC9C; }
+</style>
+
+<h2>选择游戏的视觉风格</h2>
+<p class="subtitle">7岁小朋友喜欢的画风，既要酷又要友好 — 点击选项即可</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>卡通乐高风格</h3>
+      <p>色彩明亮鲜艳，机器人像积木搭成的，圆润可爱。场景是多彩的卡通世界，有点像《Roblox》。爆炸变成彩色碎片。</p>
+    </div>
+    <div class="style-preview">
+      <div class="lego-bot">
+        <div></div><div class="lego-head"></div><div></div>
+        <div class="lego-arm"></div><div class="lego-body"></div><div class="lego-arm"></div>
+        <div></div><div class="lego-body"></div><div></div>
+        <div class="lego-leg"></div><div></div><div class="lego-leg"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>科幻机甲风格</h3>
+      <p>更有科技感的金属质感，机器人类似《Wall-E》或《大英雄天团》。场景是未来基地/太空站，有激光、能量护盾效果。</p>
+    </div>
+    <div class="style-preview">
+      <div class="mech-bot">
+        <div class="mech-head"><div class="mech-eye"></div></div>
+        <div class="mech-body">
+          <div class="mech-chest"></div>
+          <div class="mech-arm left"></div>
+          <div class="mech-arm right"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>像素/复古风格</h3>
+      <p>像《Minecraft》或经典街机游戏的低多边形/像素风格。机器人是方块组成的，场景简单但辨识度高。</p>
+    </div>
+    <div class="style-preview">
+      <div class="pixel-bot">
+        <!-- 头部 -->
+        <div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div>
+        <div class="p0"></div><div class="p0"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div>
+        <div class="p0"></div><div class="p1"></div><div class="p1"></div><div class="p5"></div><div class="p6"></div><div class="p5"></div><div class="p6"></div><div class="p1"></div><div class="p1"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div>
+        <div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p0"></div><div class="p0"></div>
+        <!-- 身体 -->
+        <div class="p2"></div><div class="p2"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p2"></div><div class="p2"></div><div class="p0"></div><div class="p0"></div>
+        <div class="p0"></div><div class="p2"></div><div class="p1"></div><div class="p3"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p3"></div><div class="p1"></div><div class="p2"></div><div class="p0"></div><div class="p0"></div>
+        <div class="p0"></div><div class="p0"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p1"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div>
+        <!-- 腿部 -->
+        <div class="p0"></div><div class="p0"></div><div class="p4"></div><div class="p4"></div><div class="p0"></div><div class="p0"></div><div class="p4"></div><div class="p4"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div>
+        <div class="p0"></div><div class="p0"></div><div class="p4"></div><div class="p4"></div><div class="p0"></div><div class="p0"></div><div class="p4"></div><div class="p4"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div><div class="p0"></div>
+      </div>
+    </div>
+  </div>
+</div>
